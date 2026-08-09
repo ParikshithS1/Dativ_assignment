@@ -1,0 +1,43 @@
+{
+  "cookies": [
+    {
+      "name": "_ga",
+      "value": "GA1.1.977673174.1786285814",
+      "domain": ".instaviv.in",
+      "path": "/",
+      "expires": 1820845814.031649,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_C1V1MDNY0Z",
+      "value": "GS2.1.s1786285814$o1$g0$t1786285814$j60$l0$h0",
+      "domain": ".instaviv.in",
+      "path": "/",
+      "expires": 1820845814.803759,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://web.instaviv.in",
+      "localStorage": [
+        {
+          "name": "theme",
+          "value": "dark"
+        },
+        {
+          "name": "palette",
+          "value": "default"
+        },
+        {
+          "name": "persist:root",
+          "value": "{\"user\":\"{\\\"currentUser\\\":{\\\"access_token\\\":\\\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiZnVsbF9uYW1lIjoiVmlrYXNoIiwiZW1haWwiOiJhaTNAZGF0YXZpdi5pbiIsImFkbWluIjpmYWxzZSwiaXNfZW1haWxfdmVyaWZpZWQiOnRydWUsImlzX3N0YWZmIjpmYWxzZSwiaXNfYXBwcm92ZWQiOmZhbHNlLCJpc19pbnN0aXR1dGUiOmZhbHNlLCJpbnN0aXR1dGVfaWRzIjpbXSwicmVmcmVzaF9rZXkiOiI4NDkzNzlkMi1hMDIwLTQ5NjEtYWFkYy0yODkzZjI0MTFhNzYiLCJ0eXBlIjoiYWNjZXNzIiwiYWNjZXNzX2tleSI6ImMyNWNiOWNkLTQ4YmEtNDc0MS05MmVjLTg4OTYyODI5OGMxOCIsImV4cCI6MTc4NjM3MjIxNH0.ooOW5_kJTVNBlJeaNwAmCHaPKS1FK-XsaLjAJrY_Yxo\\\",\\\"token_type\\\":\\\"Bearer\\\",\\\"refresh_token\\\":\\\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxIiwiZnVsbF9uYW1lIjoiVmlrYXNoIiwiZW1haWwiOiJhaTNAZGF0YXZpdi5pbiIsImFkbWluIjpmYWxzZSwiaXNfZW1haWxfdmVyaWZpZWQiOnRydWUsImlzX3N0YWZmIjpmYWxzZSwiaXNfYXBwcm92ZWQiOmZhbHNlLCJpc19pbnN0aXR1dGUiOmZhbHNlLCJpbnN0aXR1dGVfaWRzIjpbXSwicmVmcmVzaF9rZXkiOiI4NDkzNzlkMi1hMDIwLTQ5NjEtYWFkYy0yODkzZjI0MTFhNzYiLCJ0eXBlIjoicmVmcmVzaCIsImV4cCI6MTc4NjM3MjIxNH0.pgvO2e-bGYLnZ4eaByDEpHuorSc3l94DDwwlUnKVXNs\\\",\\\"user_info\\\":{\\\"id\\\":1,\\\"email\\\":\\\"ai3@dataviv.in\\\",\\\"full_name\\\":\\\"Vikash\\\",\\\"is_email_verified\\\":true,\\\"is_staff\\\":false,\\\"admin\\\":false,\\\"profile_pic\\\":null,\\\"is_institute\\\":false,\\\"is_approved\\\":false,\\\"institute_id\\\":null,\\\"is_creator\\\":false,\\\"user_role\\\":\\\"developer\\\"}},\\\"isAuthorized\\\":true,\\\"tempEmail\\\":\\\"\\\"}\",\"history\":\"{\\\"fetchHistoryRecords\\\":false,\\\"selectedHistory\\\":[],\\\"withHistory\\\":false,\\\"clearModelResponse\\\":false}\",\"category\":\"{\\\"categoryId\\\":null,\\\"isCategoryModelOpen\\\":false}\",\"route\":\"{\\\"categoryId\\\":null,\\\"projectId\\\":null,\\\"dataset_id\\\":null,\\\"folder_id\\\":null}\",\"dataCapture\":\"{\\\"collection_type\\\":\\\"\\\",\\\"data_collection_id\\\":null,\\\"data_collection_folder_id\\\":null,\\\"editCollection\\\":false,\\\"editFolder\\\":false}\",\"theme\":\"{\\\"mode\\\":\\\"dark\\\",\\\"palette\\\":\\\"default\\\"}\",\"credit\":\"{\\\"balance\\\":null,\\\"lastCreditError\\\":null,\\\"showCreditModal\\\":false,\\\"isLoadingBalance\\\":false,\\\"balanceError\\\":null}\",\"_persist\":\"{\\\"version\\\":-1,\\\"rehydrated\\\":true}\"}"
+        }
+      ]
+    }
+  ]
+}
